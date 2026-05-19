@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "tsx src/build.ts",
+    "build:pages-root": "tsx src/build.ts --pages-root",
     "check": "tsx src/check.ts",
     "dev": "tsx src/build.ts && npx serve dist"
   },

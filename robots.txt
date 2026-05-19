@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andreyshelemetev.github.io/gdeotel_russia_city_guide/sitemap.xml

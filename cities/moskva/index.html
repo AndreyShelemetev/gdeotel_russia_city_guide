@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <title>Москва: где остановиться, что посмотреть и как выбрать отель</title>
+    <meta name="description" content="Краткий гид по Москве: что посмотреть, когда ехать, какие районы выбрать и где сравнить цены на отели.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="canonical" href="https://andreyshelemetev.github.io/gdeotel_russia_city_guide/cities/moskva/">
+    <meta property="og:title" content="Москва: где остановиться, что посмотреть и как выбрать отель">
+    <meta property="og:description" content="Краткий гид по Москве: что посмотреть, когда ехать, какие районы выбрать и где сравнить цены на отели.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://andreyshelemetev.github.io/gdeotel_russia_city_guide/cities/moskva/">
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #ffffff;
+        --page: #f5f7f8;
+        --text: #1d252d;
+        --muted: #5c6975;
+        --border: #d9e0e6;
+        --link: #0b5cad;
+        --link-hover: #073f78;
+        --accent: #0b7f6b;
+        --accent-soft: #e8f5f1;
+        --warm-soft: #fff4df;
+        --shadow: 0 18px 50px rgba(24, 38, 50, 0.08);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.65;
+        color: var(--text);
+        background: var(--bg);
+      }
+
+      a {
+        color: var(--link);
+        text-decoration-thickness: 1px;
+        text-underline-offset: 3px;
+      }
+
+      a:hover {
+        color: var(--link-hover);
+      }
+
+      .site-header,
+      .site-footer {
+        background: var(--bg);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .site-footer {
+        border-top: 1px solid var(--border);
+        border-bottom: 0;
+      }
+
+      .shell {
+        width: min(100% - 32px, 960px);
+        margin: 0 auto;
+      }
+
+      .site-header .shell,
+      .site-footer .shell {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        min-height: 68px;
+      }
+
+      .brand {
+        font-weight: 700;
+        color: var(--text);
+        text-decoration: none;
+      }
+
+      .top-link {
+        font-size: 15px;
+        color: var(--muted);
+      }
+
+      main {
+        background: var(--page);
+        padding: 34px 0 42px;
+      }
+
+      article,
+      .panel {
+        background: var(--bg);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        box-shadow: var(--shadow);
+      }
+
+      article {
+        padding: clamp(22px, 4vw, 44px);
+      }
+
+      h1,
+      h2,
+      h3 {
+        line-height: 1.22;
+        margin: 0;
+        letter-spacing: 0;
+      }
+
+      h1 {
+        font-size: clamp(30px, 5vw, 46px);
+        max-width: 850px;
+      }
+
+      h2 {
+        margin-top: 34px;
+        font-size: clamp(22px, 3vw, 28px);
+      }
+
+      h3 {
+        margin-top: 18px;
+        font-size: 18px;
+      }
+
+      p {
+        margin: 14px 0 0;
+      }
+
+      .lead {
+        margin-top: 18px;
+        font-size: 18px;
+        color: #33414e;
+      }
+
+      .meta-line {
+        margin: 0 0 14px;
+        color: var(--muted);
+        font-size: 15px;
+      }
+
+      .section-list {
+        display: grid;
+        gap: 12px;
+        padding: 0;
+        margin: 16px 0 0;
+        list-style: none;
+      }
+
+      .section-list li {
+        padding: 14px 16px;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        background: #fbfcfd;
+      }
+
+      .cta {
+        margin-top: 20px;
+        padding: 22px;
+        border: 1px solid #b7dccf;
+        border-radius: 8px;
+        background: var(--accent-soft);
+      }
+
+      .cta p {
+        margin-top: 8px;
+      }
+
+      .cta-link {
+        display: inline-block;
+        margin-top: 14px;
+        padding: 11px 16px;
+        border-radius: 6px;
+        background: var(--accent);
+        color: #ffffff;
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      .cta-link:hover {
+        color: #ffffff;
+        background: #096856;
+      }
+
+      .faq-list {
+        display: grid;
+        gap: 12px;
+        margin-top: 16px;
+      }
+
+      .faq-item {
+        padding: 16px;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        background: #fbfcfd;
+      }
+
+      .faq-item h3 {
+        margin-top: 0;
+      }
+
+      .city-grid,
+      .region-grid {
+        display: grid;
+        gap: 14px;
+        padding: 0;
+        margin: 18px 0 0;
+        list-style: none;
+      }
+
+      .city-grid {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      }
+
+      .region-grid {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      }
+
+      .city-card,
+      .region-card {
+        padding: 16px;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        background: #ffffff;
+      }
+
+      .city-card a {
+        font-weight: 700;
+      }
+
+      .muted {
+        color: var(--muted);
+      }
+
+      .how-to {
+        margin-top: 28px;
+        padding: 22px;
+        border-radius: 8px;
+        background: var(--warm-soft);
+        border: 1px solid #ead7ad;
+      }
+
+      .related {
+        margin-top: 34px;
+        padding: 22px;
+        border-radius: 8px;
+        border: 1px solid var(--border);
+        background: #ffffff;
+      }
+
+      .related h2 {
+        margin-top: 0;
+      }
+
+      .related ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 0;
+        margin: 14px 0 0;
+        list-style: none;
+      }
+
+      .related a {
+        display: inline-block;
+        padding: 9px 12px;
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        background: #fbfcfd;
+        text-decoration: none;
+      }
+
+      .footer-note {
+        font-size: 14px;
+        color: var(--muted);
+      }
+
+      @media (max-width: 640px) {
+        .shell {
+          width: min(100% - 22px, 960px);
+        }
+
+        .site-header .shell,
+        .site-footer .shell {
+          align-items: flex-start;
+          flex-direction: column;
+          justify-content: center;
+          padding: 14px 0;
+        }
+
+        main {
+          padding: 20px 0 28px;
+        }
+
+        article {
+          padding: 20px;
+        }
+
+        .lead {
+          font-size: 16px;
+        }
+
+        .cta {
+          padding: 18px;
+        }
+      }
+    </style>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TouristDestination","@id":"https://andreyshelemetev.github.io/gdeotel_russia_city_guide/cities/moskva/#destination","name":"Москва","description":"Москва подходит для первой поездки по России и для повторных коротких визитов: здесь рядом находятся исторический центр, крупные музеи, театры, парки, речные набережные и современные деловые кварталы. Город удобно смотреть по районам, совмещая классические маршруты с прогулками по бульварам, рынкам и выставочным пространствам.","url":"https://andreyshelemetev.github.io/gdeotel_russia_city_guide/cities/moskva/","address":{"@type":"PostalAddress","addressLocality":"Москва","addressRegion":"Москва","addressCountry":"RU"},"touristType":"Москва подойдет тем, кто любит музеи, архитектуру, театры, городские прогулки, гастрономию и насыщенный ритм. Семьям удобно чередовать классические достопримечательности с парками и интерактивными музеями.","containsPlace":[{"@type":"TouristAttraction","name":"Красная площадь, Кремль, Александровский сад и собор Василия Блаженного как главный маршрут первого знакомства с городом."},{"@type":"TouristAttraction","name":"Парк Зарядье и набережные Москвы-реки, где удобно сделать паузу между историческим центром и прогулкой по Китай-городу."},{"@type":"TouristAttraction","name":"ВДНХ с павильонами, фонтанами, музеями и большим прогулочным пространством для семейной поездки."},{"@type":"TouristAttraction","name":"Третьяковская галерея, Пушкинский музей или Музей Москвы, если хочется собрать культурную программу вокруг искусства и истории."},{"@type":"TouristAttraction","name":"Старый Арбат, Никольская улица, Патриаршие пруды, Воробьевы горы и станции московского метро как отдельные городские маршруты."}]},{"@type":"FAQPage","@id":"https://andreyshelemetev.github.io/gdeotel_russia_city_guide/cities/moskva/#faq","mainEntity":[{"@type":"Question","name":"Где лучше остановиться в Москве впервые?","acceptedAnswer":{"@type":"Answer","text":"Самый удобный вариант для первой поездки — районы внутри Садового кольца или рядом с кольцевой линией метро. Так проще совместить Красную площадь, музеи, театры и вечерние прогулки без долгих переездов."}},{"@type":"Question","name":"Сколько дней нужно на Москву?","acceptedAnswer":{"@type":"Answer","text":"Минимум стоит заложить 2-3 дня. Этого хватит на центр, один-два музея и крупную прогулочную зону. Если хотите добавить театры, ВДНХ, усадьбы и гастрономические маршруты, планируйте 4-5 дней."}},{"@type":"Question","name":"Можно ли смотреть Москву без машины?","acceptedAnswer":{"@type":"Answer","text":"Да, для туриста метро, МЦК, МЦД, автобусы и такси обычно удобнее автомобиля. В центре много пешеходных маршрутов, а парковка и пробки могут усложнить поездку."}}]},{"@type":"BreadcrumbList","@id":"https://andreyshelemetev.github.io/gdeotel_russia_city_guide/cities/moskva/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Гид по городам России","item":"https://andreyshelemetev.github.io/gdeotel_russia_city_guide/"},{"@type":"ListItem","position":2,"name":"Москва","item":"https://andreyshelemetev.github.io/gdeotel_russia_city_guide/cities/moskva/"}]}]}</script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell">
+        <a class="brand" href="../../">Гид по городам России</a>
+        <a class="top-link" href="../../">Все города</a>
+      </div>
+    </header>
+    <main>
+      <div class="shell">
+        <article>
+          <p class="meta-line">Москва</p>
+          <h1>Путеводитель по Москве: где остановиться и что посмотреть</h1>
+          <p class="lead">Москва подходит для первой поездки по России и для повторных коротких визитов: здесь рядом находятся исторический центр, крупные музеи, театры, парки, речные набережные и современные деловые кварталы. Город удобно смотреть по районам, совмещая классические маршруты с прогулками по бульварам, рынкам и выставочным пространствам.</p>
+
+          <h2>Зачем ехать в Москву</h2>
+          <p>В Москву едут за главными символами страны, большим выбором музеев и насыщенной городской жизнью. За один день можно пройти от Кремля и Красной площади до Зарядья, вечером попасть в театр или на концерт, а на следующий день уехать на ВДНХ, в Третьяковскую галерею или к смотровым площадкам.</p>
+
+          <h2>Где лучше остановиться</h2>
+          <p>Для первой поездки удобны Тверская, Китай-город, Арбат и районы внутри Садового кольца: оттуда проще ходить пешком и быстро добираться до музеев. Если важна логистика, смотрите отели рядом с кольцевой линией метро, Белорусским, Павелецким или Киевским вокзалами. Для спокойного формата подойдут Замоскворечье, Хамовники и районы у парков.</p>
+
+          <h2>Что посмотреть</h2>
+          <ul class="section-list">
+            <li>Красная площадь, Кремль, Александровский сад и собор Василия Блаженного как главный маршрут первого знакомства с городом.</li>
+<li>Парк Зарядье и набережные Москвы-реки, где удобно сделать паузу между историческим центром и прогулкой по Китай-городу.</li>
+<li>ВДНХ с павильонами, фонтанами, музеями и большим прогулочным пространством для семейной поездки.</li>
+<li>Третьяковская галерея, Пушкинский музей или Музей Москвы, если хочется собрать культурную программу вокруг искусства и истории.</li>
+<li>Старый Арбат, Никольская улица, Патриаршие пруды, Воробьевы горы и станции московского метро как отдельные городские маршруты.</li>
+          </ul>
+
+          <h2>Когда лучше ехать</h2>
+          <p>Москва всесезонна. Для длинных прогулок комфортны май, июнь, сентябрь и начало октября. Летом больше фестивалей и речных прогулок, зимой город хорош для музеев, театров, катков и праздничной подсветки, но стоит закладывать время на погоду и транспорт.</p>
+
+          <h2>На сколько дней ехать</h2>
+          <p>На первое знакомство хватит 2-3 дней: один день на центр, второй на музеи и ВДНХ, третий на выбранный район или усадьбу. Для театров, гастрономии и поездок по окрестностям лучше планировать 4-5 дней.</p>
+
+          <h2>Кому подойдёт поездка</h2>
+          <p>Москва подойдет тем, кто любит музеи, архитектуру, театры, городские прогулки, гастрономию и насыщенный ритм. Семьям удобно чередовать классические достопримечательности с парками и интерактивными музеями.</p>
+
+          <h2>Где искать отели в Москве</h2>
+          <p>При выборе отеля в Москве сначала решите, что важнее: пеший доступ к центру, близость к вокзалу или спокойный район. Сравнивайте не только цену, но и расстояние до метро, время в пути до ключевых мест, условия отмены и отзывы о шумоизоляции.</p>
+
+          <section class="cta" aria-label="Подбор отелей">
+            <h2>Подобрать отель для поездки</h2>
+            <p>На GdeOtel можно перейти к странице города и сравнить доступные варианты размещения без лишних переходов по разным каталогам.</p>
+            <a class="cta-link" href="https://gdeotel.ru/отели/Россия/Москва/Москва">смотреть отели в Москве на GdeOtel</a>
+          </section>
+
+          <h2>Вопросы и ответы</h2>
+          <div class="faq-list">
+            <section class="faq-item">
+              <h3>Где лучше остановиться в Москве впервые?</h3>
+              <p>Самый удобный вариант для первой поездки — районы внутри Садового кольца или рядом с кольцевой линией метро. Так проще совместить Красную площадь, музеи, театры и вечерние прогулки без долгих переездов.</p>
+            </section>
+<section class="faq-item">
+              <h3>Сколько дней нужно на Москву?</h3>
+              <p>Минимум стоит заложить 2-3 дня. Этого хватит на центр, один-два музея и крупную прогулочную зону. Если хотите добавить театры, ВДНХ, усадьбы и гастрономические маршруты, планируйте 4-5 дней.</p>
+            </section>
+<section class="faq-item">
+              <h3>Можно ли смотреть Москву без машины?</h3>
+              <p>Да, для туриста метро, МЦК, МЦД, автобусы и такси обычно удобнее автомобиля. В центре много пешеходных маршрутов, а парковка и пробки могут усложнить поездку.</p>
+            </section>
+          </div>
+
+          <section class="related">
+            <h2>Другие города для поездки</h2>
+            <ul>
+              <li><a href="../sochi/">Сочи</a></li>
+<li><a href="../sankt-peterburg/">Санкт-Петербург</a></li>
+<li><a href="../kislovodsk/">Кисловодск</a></li>
+            </ul>
+          </section>
+        </article>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="shell">
+        <span class="footer-note">Гид помогает спланировать поездку и выбрать район для проживания.</span>
+        <span class="footer-note">Статический сайт для GitHub Pages.</span>
+      </div>
+    </footer>
+  </body>
+</html>

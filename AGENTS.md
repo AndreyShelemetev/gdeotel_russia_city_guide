@@ -29,6 +29,7 @@
 
 - `npm install` — установить зависимости.
 - `npm run build` — собрать сайт в `dist`.
+- `npm run build:pages-root` — собрать `dist` и зеркалировать готовые файлы в корень репозитория для GitHub Pages с источником `main`/root.
 - `npm run check` — проверить сгенерированные файлы.
 - `npm run dev` — собрать сайт и открыть локальную раздачу `dist`.
 
@@ -64,3 +65,4 @@
 - Workflow использует Node.js 22, `npm ci`, `npm run build`, `npm run check`, `configure-pages`, `upload-pages-artifact` и `deploy-pages`.
 - В GitHub Pages нужно выбрать источник GitHub Actions.
 - Базовый URL сайта задан в `SITE_URL` и должен совпадать с адресом GitHub Pages.
+- Если Pages временно настроен на `Deploy from a branch` с корнем ветки `main`, перед коммитом нужно выполнить `npm run build:pages-root`, чтобы корневой `index.html` не заменялся рендером `README.md`.

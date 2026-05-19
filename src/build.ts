@@ -1,4 +1,4 @@
-import { copyFile, mkdir, rm, writeFile } from 'node:fs/promises';
+import { copyFile, cp, mkdir, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { loadCityContent } from './utils/content';
 import { readCitiesCsv, type CityRow } from './utils/readCsv';
@@ -26,6 +26,8 @@ const CITY_CONTENT = path.join(ROOT, 'data', 'city-content.json');
 const PUBLIC_NOJEKYLL = path.join(ROOT, 'public', '.nojekyll');
 
 async function main(): Promise<void> {
+  const publishToPagesRoot = process.argv.includes('--pages-root');
+
   await rm(DIST_DIR, { recursive: true, force: true });
   await mkdir(DIST_DIR, { recursive: true });
 
@@ -77,10 +79,18 @@ async function main(): Promise<void> {
   await writeFile(path.join(DIST_DIR, 'robots.txt'), renderRobots(), 'utf8');
   await copyFile(PUBLIC_NOJEKYLL, path.join(DIST_DIR, '.nojekyll'));
 
+  if (publishToPagesRoot) {
+    await publishDistToPagesRoot();
+  }
+
   console.log('Created pages:');
   console.log('/');
   for (const page of createdPages) {
     console.log(page);
+  }
+
+  if (publishToPagesRoot) {
+    console.log('Published generated files to repository root for branch-based GitHub Pages.');
   }
 }
 
@@ -117,6 +127,20 @@ function getRelatedCities(cities: CityPageCity[], index: number): CityPageCity[]
   }
 
   return related;
+}
+
+async function publishDistToPagesRoot(): Promise<void> {
+  await rm(path.join(ROOT, 'cities'), { recursive: true, force: true });
+  await rm(path.join(ROOT, 'index.html'), { force: true });
+  await rm(path.join(ROOT, 'sitemap.xml'), { force: true });
+  await rm(path.join(ROOT, 'robots.txt'), { force: true });
+  await rm(path.join(ROOT, '.nojekyll'), { force: true });
+
+  await cp(path.join(DIST_DIR, 'cities'), path.join(ROOT, 'cities'), { recursive: true });
+  await copyFile(path.join(DIST_DIR, 'index.html'), path.join(ROOT, 'index.html'));
+  await copyFile(path.join(DIST_DIR, 'sitemap.xml'), path.join(ROOT, 'sitemap.xml'));
+  await copyFile(path.join(DIST_DIR, 'robots.txt'), path.join(ROOT, 'robots.txt'));
+  await copyFile(path.join(DIST_DIR, '.nojekyll'), path.join(ROOT, '.nojekyll'));
 }
 
 main().catch((error: unknown) => {
