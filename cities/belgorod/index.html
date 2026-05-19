@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <title>Отдых в Белгороде: достопримечательности, сезон и гостиницы</title>
+    <meta name="description" content="Городской гид по Белгороду: достопримечательности, районы, сезон и поиск гостиниц.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="canonical" href="https://andreyshelemetev.github.io/gdeotel_russia_city_guide/cities/belgorod/">
+    <meta property="og:title" content="Отдых в Белгороде: достопримечательности, сезон и гостиницы">
+    <meta property="og:description" content="Городской гид по Белгороду: достопримечательности, районы, сезон и поиск гостиниц.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://andreyshelemetev.github.io/gdeotel_russia_city_guide/cities/belgorod/">
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #ffffff;
+        --page: #f5f7f8;
+        --text: #1d252d;
+        --muted: #5c6975;
+        --border: #d9e0e6;
+        --link: #0b5cad;
+        --link-hover: #073f78;
+        --accent: #0b7f6b;
+        --accent-soft: #e8f5f1;
+        --warm-soft: #fff4df;
+        --shadow: 0 18px 50px rgba(24, 38, 50, 0.08);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.65;
+        color: var(--text);
+        background: var(--bg);
+      }
+
+      a {
+        color: var(--link);
+        text-decoration-thickness: 1px;
+        text-underline-offset: 3px;
+      }
+
+      a:hover {
+        color: var(--link-hover);
+      }
+
+      .site-header,
+      .site-footer {
+        background: var(--bg);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .site-footer {
+        border-top: 1px solid var(--border);
+        border-bottom: 0;
+      }
+
+      .shell {
+        width: min(100% - 32px, 960px);
+        margin: 0 auto;
+      }
+
+      .site-header .shell,
+      .site-footer .shell {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        min-height: 68px;
+      }
+
+      .brand {
+        font-weight: 700;
+        color: var(--text);
+        text-decoration: none;
+      }
+
+      .top-link {
+        font-size: 15px;
+        color: var(--muted);
+      }
+
+      main {
+        background: var(--page);
+        padding: 34px 0 42px;
+      }
+
+      article,
+      .panel {
+        background: var(--bg);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        box-shadow: var(--shadow);
+      }
+
+      article {
+        padding: clamp(22px, 4vw, 44px);
+      }
+
+      h1,
+      h2,
+      h3 {
+        line-height: 1.22;
+        margin: 0;
+        letter-spacing: 0;
+      }
+
+      h1 {
+        font-size: clamp(30px, 5vw, 46px);
+        max-width: 850px;
+      }
+
+      h2 {
+        margin-top: 34px;
+        font-size: clamp(22px, 3vw, 28px);
+      }
+
+      h3 {
+        margin-top: 18px;
+        font-size: 18px;
+      }
+
+      p {
+        margin: 14px 0 0;
+      }
+
+      .lead {
+        margin-top: 18px;
+        font-size: 18px;
+        color: #33414e;
+      }
+
+      .meta-line {
+        margin: 0 0 14px;
+        color: var(--muted);
+        font-size: 15px;
+      }
+
+      .section-list {
+        display: grid;
+        gap: 12px;
+        padding: 0;
+        margin: 16px 0 0;
+        list-style: none;
+      }
+
+      .section-list li {
+        padding: 14px 16px;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        background: #fbfcfd;
+      }
+
+      .cta {
+        margin-top: 20px;
+        padding: 22px;
+        border: 1px solid #b7dccf;
+        border-radius: 8px;
+        background: var(--accent-soft);
+      }
+
+      .cta p {
+        margin-top: 8px;
+      }
+
+      .cta-link {
+        display: inline-block;
+        margin-top: 14px;
+        padding: 11px 16px;
+        border-radius: 6px;
+        background: var(--accent);
+        color: #ffffff;
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      .cta-link:hover {
+        color: #ffffff;
+        background: #096856;
+      }
+
+      .faq-list {
+        display: grid;
+        gap: 12px;
+        margin-top: 16px;
+      }
+
+      .faq-item {
+        padding: 16px;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        background: #fbfcfd;
+      }
+
+      .faq-item h3 {
+        margin-top: 0;
+      }
+
+      .city-grid,
+      .region-grid {
+        display: grid;
+        gap: 14px;
+        padding: 0;
+        margin: 18px 0 0;
+        list-style: none;
+      }
+
+      .city-grid {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      }
+
+      .region-grid {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      }
+
+      .city-card,
+      .region-card {
+        padding: 16px;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        background: #ffffff;
+      }
+
+      .city-card a {
+        font-weight: 700;
+      }
+
+      .muted {
+        color: var(--muted);
+      }
+
+      .how-to {
+        margin-top: 28px;
+        padding: 22px;
+        border-radius: 8px;
+        background: var(--warm-soft);
+        border: 1px solid #ead7ad;
+      }
+
+      .related {
+        margin-top: 34px;
+        padding: 22px;
+        border-radius: 8px;
+        border: 1px solid var(--border);
+        background: #ffffff;
+      }
+
+      .related h2 {
+        margin-top: 0;
+      }
+
+      .related ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 0;
+        margin: 14px 0 0;
+        list-style: none;
+      }
+
+      .related a {
+        display: inline-block;
+        padding: 9px 12px;
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        background: #fbfcfd;
+        text-decoration: none;
+      }
+
+      .footer-note {
+        font-size: 14px;
+        color: var(--muted);
+      }
+
+      @media (max-width: 640px) {
+        .shell {
+          width: min(100% - 22px, 960px);
+        }
+
+        .site-header .shell,
+        .site-footer .shell {
+          align-items: flex-start;
+          flex-direction: column;
+          justify-content: center;
+          padding: 14px 0;
+        }
+
+        main {
+          padding: 20px 0 28px;
+        }
+
+        article {
+          padding: 20px;
+        }
+
+        .lead {
+          font-size: 16px;
+        }
+
+        .cta {
+          padding: 18px;
+        }
+      }
+    </style>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TouristDestination","@id":"https://andreyshelemetev.github.io/gdeotel_russia_city_guide/cities/belgorod/#destination","name":"Белгород","description":"Белгород — направление в регионе Белгородская область, которое удобно рассматривать как основу для короткой самостоятельной поездки. Его удобно смотреть через центральные улицы, городские музеи, парки, кафе и короткие выезды по области.","url":"https://andreyshelemetev.github.io/gdeotel_russia_city_guide/cities/belgorod/","address":{"@type":"PostalAddress","addressLocality":"Белгород","addressRegion":"Белгородская область","addressCountry":"RU"},"touristType":"Белгород подойдет для спокойной самостоятельной поездки, знакомства с регионом, прогулок по центру и коротких выездов вокруг города.","containsPlace":[{"@type":"TouristAttraction","name":"Центральные улицы и площади Белгорода: начните с них, чтобы понять масштаб города и выбрать дальнейший маршрут."},{"@type":"TouristAttraction","name":"Городские музеи, выставочные пространства или краеведческие экспозиции, где можно быстро собрать контекст о регионе Белгородская область."},{"@type":"TouristAttraction","name":"Парки, скверы и прогулочные зоны Белгорода: они помогают сделать маршрут спокойнее и не превращать поездку в гонку по точкам."},{"@type":"TouristAttraction","name":"Кафе, рынки и локальные магазины в центре: это простой способ почувствовать повседневный ритм города."},{"@type":"TouristAttraction","name":"Окрестности Белгорода: если есть дополнительный день, проверьте доступные выезды на общественном транспорте или машине."}]},{"@type":"FAQPage","@id":"https://andreyshelemetev.github.io/gdeotel_russia_city_guide/cities/belgorod/#faq","mainEntity":[{"@type":"Question","name":"Где лучше остановиться в Белгороде впервые?","acceptedAnswer":{"@type":"Answer","text":"Для первой поездки чаще всего удобны центр, район рядом с вокзалом или место с прямым транспортом до главных маршрутов. Перед бронированием проверьте отзывы о шуме, фактическое время пешком и удобство вечернего возвращения."}},{"@type":"Question","name":"Сколько дней нужно на Белгород?","acceptedAnswer":{"@type":"Answer","text":"Для короткого маршрута хватит 1-2 дней. Если поездка совмещается с делами, добавьте хотя бы полдня на центр, музей или прогулку без багажа."}},{"@type":"Question","name":"Когда лучше ехать в Белгород?","acceptedAnswer":{"@type":"Answer","text":"Город можно рассматривать круглый год. Для неспешных прогулок обычно комфортнее теплое межсезонье, а зимой лучше заранее собрать короткий маршрут с музеями и кафе."}},{"@type":"Question","name":"Подойдет ли Белгород для поездки с детьми?","acceptedAnswer":{"@type":"Answer","text":"Да, если заранее выбрать удобный район и не перегружать маршрут. Для семейной поездки особенно важны короткие переезды, понятное питание, прогулочные зоны рядом с жильем и запасной план на плохую погоду."}}]},{"@type":"BreadcrumbList","@id":"https://andreyshelemetev.github.io/gdeotel_russia_city_guide/cities/belgorod/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Гид по городам России","item":"https://andreyshelemetev.github.io/gdeotel_russia_city_guide/"},{"@type":"ListItem","position":2,"name":"Белгород","item":"https://andreyshelemetev.github.io/gdeotel_russia_city_guide/cities/belgorod/"}]}]}</script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell">
+        <a class="brand" href="../../">Гид по городам России</a>
+        <a class="top-link" href="../../">Все города</a>
+      </div>
+    </header>
+    <main>
+      <div class="shell">
+        <article>
+          <p class="meta-line">Белгородская область</p>
+          <h1>Как спланировать поездку в Белгород</h1>
+          <p class="lead">Белгород — направление в регионе Белгородская область, которое удобно рассматривать как основу для короткой самостоятельной поездки. Его удобно смотреть через центральные улицы, городские музеи, парки, кафе и короткие выезды по области.</p>
+
+          <h2>Зачем ехать в Белгород</h2>
+          <p>В Белгород стоит ехать за спокойным городским маршрутом без сложной логистики: центр, местные музеи, кафе, парки и поездки по окрестностям можно собрать за один-два дня.</p>
+
+          <h2>Где лучше остановиться</h2>
+          <p>Для первой поездки в Белгороде чаще всего удобны центральные кварталы, районы рядом с вокзалом или места с понятным выездом к основным маршрутам. Для короткой поездки полезно смотреть отзывы о шуме, состояние номера, завтраки и расстояние до остановок общественного транспорта.</p>
+
+          <h2>Что посмотреть</h2>
+          <ul class="section-list">
+            <li>Центральные улицы и площади Белгорода: начните с них, чтобы понять масштаб города и выбрать дальнейший маршрут.</li>
+<li>Городские музеи, выставочные пространства или краеведческие экспозиции, где можно быстро собрать контекст о регионе Белгородская область.</li>
+<li>Парки, скверы и прогулочные зоны Белгорода: они помогают сделать маршрут спокойнее и не превращать поездку в гонку по точкам.</li>
+<li>Кафе, рынки и локальные магазины в центре: это простой способ почувствовать повседневный ритм города.</li>
+<li>Окрестности Белгорода: если есть дополнительный день, проверьте доступные выезды на общественном транспорте или машине.</li>
+          </ul>
+
+          <h2>Когда лучше ехать</h2>
+          <p>Город можно рассматривать круглый год. Для неспешных прогулок обычно комфортнее теплое межсезонье, а зимой лучше заранее собрать короткий маршрут с музеями и кафе.</p>
+
+          <h2>На сколько дней ехать</h2>
+          <p>Для короткого маршрута хватит 1-2 дней. Если поездка совмещается с делами, добавьте хотя бы полдня на центр, музей или прогулку без багажа.</p>
+
+          <h2>Кому подойдёт поездка</h2>
+          <p>Белгород подойдет для спокойной самостоятельной поездки, знакомства с регионом, прогулок по центру и коротких выездов вокруг города.</p>
+
+          <h2>Где искать отели в Белгороде</h2>
+          <p>При поиске отеля в Белгороде сравнивайте не только цену, но и расположение, отзывы, условия отмены, время заезда, парковку и транспорт до нужных мест.</p>
+
+          <section class="cta" aria-label="Подбор отелей">
+            <h2>Подобрать отель для поездки</h2>
+            <p>На GdeOtel можно перейти к странице города и сравнить доступные варианты размещения без лишних переходов по разным каталогам.</p>
+            <a class="cta-link" href="https://gdeotel.ru/отели/Россия/Белгородская-область/Белгород">открыть страницу отелей Белгорода</a>
+          </section>
+
+          <h2>Вопросы и ответы</h2>
+          <div class="faq-list">
+            <section class="faq-item">
+              <h3>Где лучше остановиться в Белгороде впервые?</h3>
+              <p>Для первой поездки чаще всего удобны центр, район рядом с вокзалом или место с прямым транспортом до главных маршрутов. Перед бронированием проверьте отзывы о шуме, фактическое время пешком и удобство вечернего возвращения.</p>
+            </section>
+<section class="faq-item">
+              <h3>Сколько дней нужно на Белгород?</h3>
+              <p>Для короткого маршрута хватит 1-2 дней. Если поездка совмещается с делами, добавьте хотя бы полдня на центр, музей или прогулку без багажа.</p>
+            </section>
+<section class="faq-item">
+              <h3>Когда лучше ехать в Белгород?</h3>
+              <p>Город можно рассматривать круглый год. Для неспешных прогулок обычно комфортнее теплое межсезонье, а зимой лучше заранее собрать короткий маршрут с музеями и кафе.</p>
+            </section>
+<section class="faq-item">
+              <h3>Подойдет ли Белгород для поездки с детьми?</h3>
+              <p>Да, если заранее выбрать удобный район и не перегружать маршрут. Для семейной поездки особенно важны короткие переезды, понятное питание, прогулочные зоны рядом с жильем и запасной план на плохую погоду.</p>
+            </section>
+          </div>
+
+          <section class="related">
+            <h2>Другие города для поездки</h2>
+            <ul>
+              <li><a href="../esto-sadok/">Эсто-Садок</a></li>
+<li><a href="../ulyanovsk/">Ульяновск</a></li>
+<li><a href="../alushta/">Алушта</a></li>
+            </ul>
+          </section>
+        </article>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="shell">
+        <span class="footer-note">Гид помогает спланировать поездку и выбрать район для проживания.</span>
+        <span class="footer-note">Статический сайт для GitHub Pages.</span>
+      </div>
+    </footer>
+  </body>
+</html>

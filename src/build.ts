@@ -14,6 +14,7 @@ import { renderCityPage, type CityPageCity } from './templates/city-page';
 import { renderIndexPage } from './templates/index-page';
 import { renderRobots } from './templates/robots';
 import { renderSitemap } from './templates/sitemap';
+import { createFallbackCityContent } from './utils/generatedContent';
 
 interface BuildCity extends CityRow {
   slug: string;
@@ -52,10 +53,7 @@ async function main(): Promise<void> {
   const createdPages: string[] = [];
 
   for (const [index, city] of readyCities.entries()) {
-    const cityContent = content[city.city_ru];
-    if (!cityContent) {
-      throw new Error(`Missing content for ready city "${city.city_ru}"`);
-    }
+    const cityContent = content[city.city_ru] ?? createFallbackCityContent(city);
 
     const pagePath = `/cities/${city.slug}/`;
     const html = renderCityPage({
